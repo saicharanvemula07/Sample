@@ -1,4 +1,5 @@
 # Sample
 This is my first git hub repository
 <br>
-hello
+hello (Sai charan)
+this is the line i am commiting newly.
